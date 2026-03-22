@@ -1,0 +1,15 @@
+[project]
+name = "whatsapp-gateway"
+version = "0.2.0"
+description = "Terminal-based WhatsApp messaging client"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "websockets>=13.1",
+    "loguru>=0.7.2",
+    "textual>=0.80",
+]
+
+[project.scripts]
+whatsapp-tui = "main:main"
